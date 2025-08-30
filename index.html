@@ -2,11 +2,33 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Menú Sin TACC</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú Sin TACC - La Despensa Sin Gluten</title>
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <h1>Bienvenido a "La Despensa Sin Gluten"</h1>
-    <p>Simulador básico de pedidos de comida sin TACC.</p>
+    <header>
+        <h1>La Despensa Sin Gluten</h1>
+        <p>Simulador de pedidos de comida sin TACC</p>
+    </header>
+
+    <main>
+        <section id="menu-section">
+            <h2>Nuestro Menú</h2>
+            <div id="menu-container"></div>
+        </section>
+
+        <section id="pedido-section">
+            <h2>Tu Pedido</h2>
+            <div id="pedido-container">
+                <p>No hay productos en el pedido</p>
+            </div>
+            <div id="total-container">
+                <strong>Total: $0</strong>
+            </div>
+            <button id="limpiar-pedido">Limpiar Pedido</button>
+        </section>
+    </main>
 
     <script src="js/script.js"></script>
 </body>
