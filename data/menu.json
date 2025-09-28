@@ -1,0 +1,99 @@
+{
+  "categorias": [
+    {
+      "id": 1,
+      "nombre": "Platos Principales",
+      "productos": [
+        {
+          "id": 1,
+          "nombre": "Milanesa de soja sin TACC",
+          "descripcion": "Milanesa vegana preparada con soja y harina libre de gluten",
+          "precio": 2500,
+          "imagen": "images/milanesa-soja.jpg",
+          "disponible": true,
+          "ingredientes": ["soja", "harina sin gluten", "especias"],
+          "tiempo_preparacion": 15
+        },
+        {
+          "id": 2,
+          "nombre": "Pizza sin gluten",
+          "descripcion": "Pizza con masa libre de gluten y ingredientes frescos",
+          "precio": 3000,
+          "imagen": "images/pizza-sin-gluten.jpg",
+          "disponible": true,
+          "ingredientes": ["harina sin gluten", "tomate", "queso", "oregano"],
+          "tiempo_preparacion": 20
+        },
+        {
+          "id": 3,
+          "nombre": "Pastas sin TACC",
+          "descripcion": "Fideos de arroz con salsa casera sin gluten",
+          "precio": 2800,
+          "imagen": "images/pastas-sin-tacc.jpg",
+          "disponible": true,
+          "ingredientes": ["fideos de arroz", "salsa casera", "queso parmesano"],
+          "tiempo_preparacion": 12
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "nombre": "Ensaladas",
+      "productos": [
+        {
+          "id": 4,
+          "nombre": "Ensalada fresca mixta",
+          "descripcion": "Mezcla de hojas verdes, tomates cherry y aderezo casero",
+          "precio": 1800,
+          "imagen": "images/ensalada-fresca.jpg",
+          "disponible": true,
+          "ingredientes": ["lechuga", "rucula", "tomates cherry", "aderezo casero"],
+          "tiempo_preparacion": 5
+        },
+        {
+          "id": 5,
+          "nombre": "Ensalada Caesar sin gluten",
+          "descripcion": "Ensalada caesar con croutones sin TACC",
+          "precio": 2200,
+          "imagen": "images/ensalada-caesar.jpg",
+          "disponible": true,
+          "ingredientes": ["lechuga romana", "croutones sin gluten", "parmesano", "aderezo caesar"],
+          "tiempo_preparacion": 8
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "nombre": "Postres",
+      "productos": [
+        {
+          "id": 6,
+          "nombre": "Brownie sin gluten",
+          "descripcion": "Delicioso brownie de chocolate libre de TACC",
+          "precio": 1500,
+          "imagen": "images/brownie-sin-gluten.jpg",
+          "disponible": true,
+          "ingredientes": ["harina de almendras", "chocolate", "huevos", "azucar"],
+          "tiempo_preparacion": 25
+        },
+        {
+          "id": 7,
+          "nombre": "Torta de zanahoria",
+          "descripcion": "Torta casera de zanahoria con frosting de queso crema",
+          "precio": 2000,
+          "imagen": "images/torta-zanahoria.jpg",
+          "disponible": false,
+          "ingredientes": ["zanahoria", "harina sin gluten", "queso crema", "canela"],
+          "tiempo_preparacion": 30
+        }
+      ]
+    }
+  ],
+  "configuracion": {
+    "descuento_primera_compra": 10,
+    "minimo_delivery": 3000,
+    "costo_delivery": 500,
+    "tiempo_delivery_min": 30,
+    "tiempo_delivery_max": 45
+  }
+}
